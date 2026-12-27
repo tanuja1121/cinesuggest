@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block content %}
+{% if page == 'home' %}
+<section class="hero aurora-hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse-dot"></span> MOVIE NIGHT MADE EASY</div>
+      <h1>Not sure what to<br class="desktop-break"> <span>watch tonight?</span></h1>
+      <p>Find your next favourite movie in Hindi, Marathi or English. Whether you want a laugh, a thriller or something heartfelt, there’s always something worth watching.</p>
+      <form class="hero-search glass" id="hero-search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="hero-query" type="search" placeholder="Try Sairat, 3 Idiots or Interstellar..." aria-label="Search for a movie" autocomplete="off">
+        <button class="button primary" type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="hero-actions">
+        <a href="#discover" class="button primary">Explore Movies <span aria-hidden="true">→</span></a>
+        <button type="button" class="button secondary random-button" title="Let CineSuggest pick a random movie that matches your filters."><span aria-hidden="true">⤨</span> Surprise me</button>
+      </div>
+      <div class="hero-stats"><span><strong>{{ movie_count }}</strong> movies</span><span><strong>3</strong> languages</span><span><strong>✦</strong> Personalized picks</span></div>
+    </div>
+    <aside class="mood-panel glass">
+      <div class="mood-panel-heading"><span class="mood-orb">✦</span><div><small>YOUR NEXT WATCH</small><h2>How are you feeling?</h2></div></div>
+      <p>Choose a mood. We'll find something that fits.</p>
+      <div class="mood-options">
+        {% for mood, symbol in [('Feel-good','☼'),('Exciting','ϟ'),('Emotional','♡'),('Suspenseful','◈'),('Inspiring','✦')] %}
+        <button type="button" class="mood-choice" data-mood="{{ mood }}"><span aria-hidden="true">{{ symbol }}</span>{{ mood }}<small aria-hidden="true">→</small></button>
+        {% endfor %}
+      </div>
+      <a class="profile-link" href="{{ url_for('for_you') }}">✦ Explore your personalized picks <span>→</span></a>
+    </aside>
+  </div>
+</section>
+{% endif %}
+<section id="discover" class="container discover-section">
+  <div class="section-header">
+    <div>
+      <span class="eyebrow cyan-text">{% if page == 'favorites' %}YOUR WATCHLIST{% elif page == 'for-you' %}YOUR TASTE, YOUR RECOMMENDATIONS{% else %}DISCOVER CINEMA{% endif %}</span>
+      <h2>{% if page == 'favorites' %}Your favorites{% elif page == 'genres' %}Explore by genre{% elif page == 'for-you' %}Recommended for you{% elif page == 'explore' %}Explore movies{% else %}Explore across languages{% endif %}</h2>
+      <p>{% if page == 'favorites' %}Your personal watchlist. Save a film with the heart button and come back to it whenever you like.{% elif page == 'for-you' %}Discover new films based on your own star ratings and favorites. Rate more movies to make your recommendations more relevant.{% elif page == 'genres' %}A genre is a type of movie, such as comedy, action or thriller. Choose a genre below to discover films in that category.{% elif page == 'explore' %}Browse the full collection. Search by movie title or narrow your choices by language, genre, mood, rating and release year.{% else %}Three languages. Find a film that feels right for you.{% endif %}</p>
+    </div>
+    {% if page != 'favorites' %}<button type="button" class="button secondary random-button"><span aria-hidden="true">⤨</span> Random movie</button>{% endif %}
+  </div>
+  {% if page == 'for-you' %}
+  <div class="personal-summary glass">
+    <div class="mood-orb">✦</div><div><strong><span id="rated-count">{{ user_ratings|length }}</span> movies rated · {{ favorite_ids|length }} favorites</strong><p id="personal-message">Your personal ratings and saved films shape these recommendations.</p></div><a href="{{ url_for('explore') }}" class="button secondary small">Rate more movies →</a>
+  </div>
+  {% endif %}
+
+  <div class="language-tabs" id="language-tabs" aria-label="Language filters">
+    <button type="button" class="lang-tab active" data-language="" aria-pressed="true"><span>All languages</span><small>{{movie_count}}</small></button>
+    {% for language in languages %}<button type="button" class="lang-tab" data-language="{{ language }}" aria-pressed="false"><span>{{ language }}</span><small>{{ language_counts.get(language, 0) }}</small></button>{% endfor %}
+  </div>
+  <div class="genre-chips" id="genre-chips" aria-label="Quick genre filters">
+    <button type="button" class="chip active" data-genre="" aria-pressed="true">All genres</button>
+    {% for genre in all_genres %}<button type="button" class="chip" data-genre="{{ genre }}" aria-pressed="false">{{ genre }}</button>{% endfor %}
+  </div>
+  <form class="filter-panel glass" id="filters">
+    <label class="filter-field search-field"><span>Movie title</span><div class="field-inner"><span class="search-icon" aria-hidden="true"></span><input id="query" type="search" placeholder="Search movies..." autocomplete="off"></div></label>
+    <label class="filter-field"><span>Genre</span><select id="genre"><option value="">All genres</option>{% for genre in all_genres %}<option>{{genre}}</option>{% endfor %}</select></label>
+    <label class="filter-field"><span>Mood</span><select id="mood"><option value="">Any mood</option>{% for mood in moods %}<option>{{mood}}</option>{% endfor %}</select></label>
+    <label class="filter-field"><span>IMDb rating</span><select id="rating"><option value="0">Any rating</option><option value="6">6.0+</option><option value="7">7.0+</option><option value="8">8.0+</option><option value="8.5">8.5+</option><option value="9">9.0+</option></select></label>
+    {% if page != 'for-you' %}<label class="filter-field"><span>Sort by</span><select id="sort"><option value="popular">Popularity</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="rating">Highest rated</option></select></label>{% else %}<input type="hidden" id="sort" value="popular">{% endif %}
+    <button type="button" class="button text-button reset-button" id="reset">Reset</button>
+  </form>
+  <div class="results-header"><h3 id="results-title">{% if page == 'favorites' %}Saved movies{% elif page == 'for-you' %}Personalized picks{% else %}Popular picks{% endif %}</h3><span id="results-count" role="status" aria-live="polite"></span></div>
+  <div id="loading" class="loading" aria-label="Loading movies"><span class="spinner"></span> Finding movies…</div>
+  <div id="movie-grid" class="movie-grid"></div>
+  <div class="load-more-area" id="load-more-area" hidden><button class="button secondary" id="load-more" type="button">Load more movies ↓</button></div>
+  <div id="empty" class="empty-state glass" hidden><div class="empty-icon" aria-hidden="true">⌕</div><h3>No movies found</h3><p id="empty-message">Try another search or adjust your filters.</p><button class="button primary" id="empty-reset">Clear filters</button></div>
+  <section id="suggested-section" class="similar-section" hidden>
+    <div class="section-header"><div><span class="eyebrow cyan-text">✦ CONTENT-BASED RECOMMENDATIONS</span><h2 id="suggestion-heading">Similar movies</h2><p>Ranked using TF-IDF and cosine similarity of genres, themes and directors.</p></div></div>
+    <div id="suggested-grid" class="movie-grid"></div>
+  </section>
+  {% if rating_date %}<p class="data-note">IMDb ratings and vote counts: snapshot {{ rating_date }}. Popularity is based on vote count, not real-time trends.</p>{% else %}<p class="data-note">IMDb ratings are not installed. See README for the optional educational data setup.</p>{% endif %}
+</section>
+{% endblock %}

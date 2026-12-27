@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}About — CineSuggest{% endblock %}
+{% block content %}
+<section class="container simple-page about-page">
+  <div class="about-intro">
+    <div>
+      <span class="eyebrow cyan-text">ABOUT CINESUGGEST</span>
+      <h1>Spend less time searching.<br>Enjoy more movies.</h1>
+      <p class="lead">CineSuggest is a movie recommendation system that helps you find films in Hindi, Marathi and English according to your taste, mood and preferred genres. Built as an AI-domain internship project, it brings movie discovery and content-based recommendations together in one easy-to-use website.</p>
+      <a class="button primary" href="{{ url_for('explore') }}">Explore movies →</a>
+    </div>
+    <div class="about-stats glass">
+      <div class="about-stat-total"><strong>{{ movie_count }}</strong><span>Movies in the catalog</span></div>
+      {% for language in languages %}
+      <div class="about-stat-language"><span>{{ language }}</span><strong>{{ language_counts.get(language,0) }}</strong></div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <section class="about-section">
+    <h2>Find a movie your way</h2>
+    <p class="about-section-description">Use the website however you like — browse, filter, rate, or save a movie for later.</p>
+    <div class="about-feature-grid">
+      <article class="glass about-card"><h3>Explore</h3><p>Browse the entire movie catalog and combine search, language, genre, mood, IMDb rating and sorting filters.</p><a class="cyan-text" href="{{ url_for('explore') }}">Browse all movies →</a></article>
+      <article class="glass about-card"><h3>Genres</h3><p>A genre is a category of film, such as Action, Comedy, Horror or Thriller. Choose a genre to narrow the list to the type of story you want to watch.</p><a class="cyan-text" href="{{ url_for('genre_page') }}">Explore genres →</a></article>
+      <article class="glass about-card"><h3>For You</h3><p>Receive personal recommendations based on the films you've rated and favorited. New users get a starting list; suggestions adapt as you share your preferences.</p><a class="cyan-text" href="{{ url_for('for_you') }}">See your picks →</a></article>
+      <article class="glass about-card"><h3>Favorites</h3><p>Save a movie with the heart icon and keep a personal watchlist. Sign in to keep your saved movies and personal ratings across sessions.</p><a class="cyan-text" href="{{ url_for('favorites_page') }}">View watchlist →</a></article>
+      <article class="glass about-card"><h3>Surprise me</h3><p>Can't decide? This button randomly selects one movie that matches your active language, genre, mood and IMDb rating filters, then opens its details.</p><a class="cyan-text" href="{{ url_for('home') }}">Try it on Home →</a></article>
+      <article class="glass about-card"><h3>Movie details &amp; ratings</h3><p>View the plot, poster, director, cast, duration, release year and similar films. Give your own 1–5-star rating. Public IMDb scores are separate, out of 10.</p><a class="cyan-text" href="{{ url_for('explore') }}">Find a title →</a></article>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>How the recommendation system works</h2>
+    <p class="about-section-description">CineSuggest uses content-based filtering with Python and scikit-learn. It ranks related movies using their content instead of requiring a large dataset of other users' behavior.</p>
+    <div class="about-grid algorithm-grid">
+      <article class="glass about-card"><span class="step-label">STEP 1</span><h3>Curated movie data</h3><p>Each film has genres, keywords and director information. These attributes describe its content and form the input to the recommendation engine.</p></article>
+      <article class="glass about-card"><span class="step-label">STEP 2</span><h3>TF-IDF vectors</h3><p>Scikit-learn converts those text features into numerical vectors. Important shared terms carry more weight.</p></article>
+      <article class="glass about-card"><span class="step-label">STEP 3</span><h3>Cosine similarity</h3><p>Compare movie vectors to identify related films. The higher the similarity score, the more content features are shared. It is not a probability of enjoyment.</p></article>
+      <article class="glass about-card"><span class="step-label">STEP 4</span><h3>Personalized recommendations</h3><p>Positive star ratings and favorites boost similar films; low ratings reduce their ranking. Previously rated and saved films are excluded from fresh For You picks.</p></article>
+    </div>
+    <div class="about-example glass">
+      <div class="about-example-text"><h3>A simple example</h3><p>When you choose Sairat, the engine compares its genres, themes and director with those of other films. Fandry is a strong content match because both share romance, drama, rural themes and the same director. Try rating Sairat and visiting For You.</p></div>
+      <a class="button secondary" href="{{ url_for('movie_detail', movie_id='sairat') }}">Try Sairat →</a>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>Technology stack</h2>
+    <div class="about-tech-grid">
+      <div class="glass about-tech"><strong>Python &amp; Flask</strong><span>Backend and website routes</span></div>
+      <div class="glass about-tech"><strong>scikit-learn</strong><span>TF-IDF feature extraction and similarity</span></div>
+      <div class="glass about-tech"><strong>HTML, CSS &amp; JavaScript</strong><span>Responsive interface and interactions</span></div>
+      <div class="glass about-tech"><strong>JSON &amp; SQLite</strong><span>Movie catalog, accounts and preferences</span></div>
+    </div>
+  </section>
+  <section class="about-section">
+    <h2>Data, credits &amp; limitations</h2>
+    <div class="glass about-card credits">
+      <p><strong>Movie information:</strong> Catalog metadata and posters reference Wikipedia film pages and TMDB image CDN. Film descriptions and genre/theme labels are curated for this educational project; posters belong to their respective rights holders. External reference links on movie details pages allow you to read more and check information independently. They are not streaming links.</p>
+      <p><strong>IMDb scores:</strong> <a class="cyan-text" href="https://developer.imdb.com/non-commercial-datasets/" target="_blank" rel="noopener noreferrer">IMDb Non-Commercial Datasets</a>{% if rating_date %} ({{ rating_date }} snapshot){% endif %}. They are not live ratings; vote count is the popularity proxy. Information courtesy of IMDb (https://www.imdb.com). Used with permission under limited personal and non-commercial terms.</p>
+      <p><strong>Research:</strong> <a class="cyan-text" href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html" target="_blank" rel="noopener noreferrer">TfidfVectorizer</a> and <a class="cyan-text" href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html" target="_blank" rel="noopener noreferrer">cosine_similarity</a>. This is a classical content-based ranking system, not a neural network or generative AI model.</p>
+      <p><strong>Background:</strong> <a class="cyan-text" href="https://commons.wikimedia.org/wiki/File:Starry_night_sky.jpg" target="_blank" rel="noopener noreferrer">Starry night sky</a> by Eddie basler, licensed under <a class="cyan-text" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Shown with a CSS color overlay; original photograph is unaltered.</p>
+      <p><strong>Project scope:</strong> A local educational demonstration for movie discovery. Recommendations are based on the available catalog and user preferences. This is not a streaming platform. For a public deployment, obtain authorization for third-party artwork and data, and add production security and privacy safeguards.</p>
+    </div>
+  </section>
+</section>
+{% endblock %}

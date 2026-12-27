@@ -1,0 +1,16 @@
+<article class="movie-card glass">
+  <a class="poster" href="{{ url_for('movie_detail', movie_id=m.id) }}" aria-label="View {{ m.title }}">
+    <span class="poster-fallback">{{ m.title }}</span>
+    {% if m.poster_url %}<img src="{{ m.poster_url }}" data-fallback="{{ m.poster_fallback_url }}" alt="{{ m.title }} poster" loading="lazy" decoding="async">{% endif %}
+    {% if m.rating is not none %}<span class="rating-badge"><span aria-hidden="true">★</span> {{ '%.1f'|format(m.rating) }}</span>{% endif %}
+  </a>
+  <button type="button" class="favorite-button {% if m.id in favorite_ids %}saved{% endif %}" data-favorite="{{ m.id }}" aria-label="{% if m.id in favorite_ids %}Remove from{% else %}Add to{% endif %} favorites: {{ m.title }}" aria-pressed="{{ 'true' if m.id in favorite_ids else 'false' }}">{{ '♥' if m.id in favorite_ids else '♡' }}</button>
+  <div class="card-content">
+    <div class="card-meta"><span class="language-badge">{{ m.language }}</span><span>{{ m.year }}</span><span class="meta-dot"></span><span>{{ m.genres[0] }}</span></div>
+    <h3><a href="{{ url_for('movie_detail', movie_id=m.id) }}">{{ m.title }}</a></h3>
+    {% if m.similarity is defined %}<span class="match-badge">✦ {{ m.similarity }}% similarity</span>{% endif %}
+    <p>{{ m.description }}</p>
+    {% if m.reason is defined %}<div class="reason-text">{{ m.reason }}</div>{% endif %}
+    <a class="button card-button" href="{{ url_for('movie_detail', movie_id=m.id) }}">View details {% if m.id in user_ratings %}<small>Rated {{user_ratings[m.id]}}★</small>{% endif %}<span aria-hidden="true">→</span></a>
+  </div>
+</article>

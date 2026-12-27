@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <meta name="theme-color" content="#091525">
+  <meta name="referrer" content="no-referrer">
+  <title>{% block title %}CineSuggest — Find your next favourite movie{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body data-page="{{ page }}">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="navbar">
+    <div class="nav-inner container">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="CineSuggest home"><span class="brand-icon" aria-hidden="true"><span class="brand-play">▶</span></span><span class="brand-word">Cine<span>Suggest</span></span></a>
+      <button id="nav-toggle" class="icon-button mobile-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        {% for label, endpoint, active in [('Home','home','home'),('Explore','explore','explore'),('Genres','genre_page','genres'),('For You','for_you','for-you'),('Favorites','favorites_page','favorites'),('About','about','about')] %}
+        <a class="{% if page == active %}active{% endif %}" href="{{ url_for(endpoint) }}" {% if page == active %}aria-current="page"{% endif %}>{% if active == 'for-you' %}<span class="nav-spark">✦</span> {% endif %}{{ label }}{% if active == 'favorites' %}<span id="fav-count" class="fav-count">{{ favorite_ids|length }}</span>{% endif %}</a>
+        {% endfor %}
+        {% if user_name %}
+          <span class="account-name" title="{{ user_name }}">{{ user_name }}</span>
+          <form action="{{ url_for('logout') }}" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button secondary small" type="submit">Log out</button></form>
+        {% else %}
+          <div class="nav-account"><a class="login-link" href="{{ url_for('login') }}">Login</a><a class="button primary small" href="{{ url_for('signup') }}">Sign up <span aria-hidden="true">→</span></a></div>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">{% block content %}{% endblock %}</main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="{{ url_for('home') }}"><span class="brand-icon" aria-hidden="true">▶</span><span class="brand-word">Cine<span>Suggest</span></span></a>
+      <span>Hindi · Marathi · English</span>
+      <div><a href="{{ url_for('about') }}">Credits &amp; methodology</a><button type="button" id="cookie-settings" class="link-button">Cookie settings</button></div>
+    </div>
+  </footer>
+  <aside class="cookie-panel glass" id="cookie-panel" aria-label="Cookie preferences" hidden>
+    <div class="cookie-head"><span class="cookie-icon" aria-hidden="true">◉</span><h2>Cookie preferences</h2></div>
+    <p>Essential cookies remember your session, sign-in, ratings and favorites. Your preference is saved on this device. No advertising or tracking cookies are used.</p>
+    <div class="cookie-actions"><button id="cookie-decline" class="button secondary small">Essential only</button><button id="cookie-accept" class="button primary small">Accept cookies</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

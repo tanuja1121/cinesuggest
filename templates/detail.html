@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ movie.title }} — CineSuggest{% endblock %}
+{% block content %}
+<section class="detail-hero">
+  <div class="container">
+    <a class="back-link" href="{{ url_for('explore') }}">← Back to explore</a>
+    <div class="detail-layout">
+      <div class="detail-poster"><span class="poster-fallback">{{ movie.title }}</span>{% if movie.poster_url %}<img src="{{ movie.poster_url }}" data-fallback="{{ movie.poster_fallback_url }}" alt="{{ movie.title }} poster">{% endif %}</div>
+      <div class="detail-content">
+        <span class="eyebrow cyan-text">{{ movie.language|upper }} CINEMA</span>
+        <h1>{{ movie.title }}</h1>
+        <div class="detail-meta">{% if movie.rating is not none %}<span class="rating-badge static"><span aria-hidden="true">★</span> {{ '%.1f'|format(movie.rating) }} IMDb</span>{% endif %}<span>{{ movie.year }}</span>{% if movie.runtime %}<span>{{ movie.runtime }} min</span>{% endif %}</div>
+        <div class="genre-chips detail-chips">{% for genre in movie.genres %}<a class="chip" href="{{ url_for('genre_page', genre=genre, language=movie.language) }}">{{ genre }}</a>{% endfor %}</div>
+        <h2>Overview</h2>
+        <p class="synopsis">{{ movie.description }}</p>
+        <div class="detail-facts glass"><div><span>Director</span><strong>{{ movie.director }}</strong></div><div><span>Starring</span><strong>{{ movie.cast|join(', ') or 'Not listed' }}</strong></div></div>
+        <div class="rating-panel glass" id="personal-rating" data-movie="{{ movie.id }}" data-initial="{{ user_ratings.get(movie.id, 0) }}">
+          <div><h2>Your rating</h2><p>Give this film your own rating out of 5 stars. This helps improve your For You recommendations and is separate from the IMDb score.</p></div>
+          <div class="star-row" aria-label="Rate from 1 to 5 stars">{% for i in range(1,6) %}<button type="button" class="star-button {% if user_ratings.get(movie.id,0) >= i %}filled{% endif %}" data-stars="{{ i }}" aria-label="Rate {{i}} out of 5" aria-pressed="{{ 'true' if user_ratings.get(movie.id,0) == i else 'false' }}">★</button>{% endfor %}</div>
+          <div class="rating-status"><span id="rating-label">{{ user_ratings.get(movie.id,0) ~ ' / 5' if movie.id in user_ratings else 'Not rated yet' }}</span><button class="link-button" id="clear-rating" type="button">Clear rating</button><a class="cyan-text" href="{{ url_for('for_you') }}">View For You →</a></div>
+        </div>
+        <div class="hero-actions"><button class="button primary detail-favorite {% if movie.id in favorite_ids %}saved{% endif %}" data-favorite="{{ movie.id }}" data-detail="1" aria-pressed="{{ 'true' if movie.id in favorite_ids else 'false' }}">{{ '♥ Saved to favorites' if movie.id in favorite_ids else '♡ Add to favorites' }}</button></div>
+        {% if movie.imdb or movie.source_url %}
+        <div class="film-references" aria-label="External movie references">
+          <div class="film-reference-heading"><span>External references</span><small>Open in a new tab for more information.</small></div>
+          <div class="film-reference-links">
+            {% if movie.imdb %}<a href="https://www.imdb.com/title/{{ movie.imdb }}/" target="_blank" rel="noopener noreferrer" title="View the movie's official IMDb listing and public ratings">IMDb details <span aria-hidden="true">→</span></a>{% endif %}
+            {% if movie.source_url and (not movie.imdb or 'imdb.com/title/' ~ movie.imdb not in movie.source_url) %}<a href="{{ movie.source_url }}" target="_blank" rel="noopener noreferrer" title="Read the reference used for the movie's information">{% if 'wikipedia.org' in movie.source_url %}Wikipedia film page{% else %}Movie information source{% endif %} <span aria-hidden="true">→</span></a>{% endif %}
+          </div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container discover-section">
+  <div class="section-header"><div><span class="eyebrow cyan-text">✦ CONTENT-BASED FILTERING</span><h2>More movies like {{ movie.title }}</h2><p>These titles share content features. Similarity is a cosine score, not a probability that you'll like the film.</p></div></div>
+  <div class="movie-grid">{% for m in similar %}{% include "card.html" %}{% else %}<p>No similar movies in this catalog yet.</p>{% endfor %}</div>
+</section>
+{% endblock %}

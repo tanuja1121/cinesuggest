@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+instance/
+.env
+
+# Local educational poster cache + IMDb non-commercial rating snapshot.
+# Do not publish third-party artwork or the rating snapshot with source code.
+static/images/*
+!static/images/.gitkeep
+data/ratings_snapshot.json

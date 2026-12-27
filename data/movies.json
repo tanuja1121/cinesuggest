@@ -1,0 +1,3096 @@
+[
+  {
+    "id": "interstellar",
+    "title": "Interstellar",
+    "year": 2014,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "runtime": 169,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain"
+    ],
+    "poster": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "description": "As Earth becomes uninhabitable, a former pilot joins a mission beyond the stars to find a new home for humanity.",
+    "keywords": [
+      "space",
+      "time",
+      "survival",
+      "family",
+      "science"
+    ],
+    "imdb": "tt0816692",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "source_url": "https://www.imdb.com/title/tt0816692/",
+    "local_poster": "interstellar.jpg"
+  },
+  {
+    "id": "inception",
+    "title": "Inception",
+    "year": 2010,
+    "genres": [
+      "Sci-Fi",
+      "Action",
+      "Thriller"
+    ],
+    "runtime": 148,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page"
+    ],
+    "poster": "/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "description": "A specialist who enters other people's dreams takes on a seemingly impossible mission that could reunite him with his family.",
+    "keywords": [
+      "mind",
+      "dreams",
+      "heist",
+      "time",
+      "reality"
+    ],
+    "imdb": "tt1375666",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "source_url": "https://www.imdb.com/title/tt1375666/",
+    "local_poster": "inception.jpg"
+  },
+  {
+    "id": "dark-knight",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "runtime": 152,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart"
+    ],
+    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "description": "Batman faces an unpredictable criminal who threatens Gotham and forces its heroes into difficult moral choices.",
+    "keywords": [
+      "hero",
+      "crime",
+      "justice",
+      "city"
+    ],
+    "imdb": "tt0468569",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "source_url": "https://www.imdb.com/title/tt0468569/",
+    "local_poster": "dark-knight.jpg"
+  },
+  {
+    "id": "dune-part-two",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Action"
+    ],
+    "runtime": 166,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson"
+    ],
+    "poster": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+    "description": "Paul Atreides joins the Fremen on a desert world while confronting the burden of prophecy, revenge and power.",
+    "keywords": [
+      "space",
+      "desert",
+      "destiny",
+      "war"
+    ],
+    "imdb": "tt15239678",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+    "source_url": "https://www.imdb.com/title/tt15239678/",
+    "local_poster": "dune-part-two.jpg"
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "runtime": 180,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon"
+    ],
+    "poster": "/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+    "description": "A scientist leads a wartime research project and later reckons with its profound moral and political consequences.",
+    "keywords": [
+      "science",
+      "history",
+      "ethics",
+      "biography"
+    ],
+    "imdb": "tt15398776",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+    "source_url": "https://www.imdb.com/title/tt15398776/",
+    "local_poster": "oppenheimer.jpg"
+  },
+  {
+    "id": "shawshank-redemption",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "runtime": 142,
+    "director": "Frank Darabont",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman",
+      "Bob Gunton"
+    ],
+    "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "description": "Two men form a lasting friendship in prison, finding dignity and hope in the face of injustice.",
+    "keywords": [
+      "friendship",
+      "hope",
+      "justice",
+      "survival"
+    ],
+    "imdb": "tt0111161",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "source_url": "https://www.imdb.com/title/tt0111161/",
+    "local_poster": "shawshank-redemption.jpg"
+  },
+  {
+    "id": "spider-verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "runtime": 140,
+    "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    "cast": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Brian Tyree Henry"
+    ],
+    "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "description": "Miles Morales journeys into a multiverse of Spider-People and must decide what it really means to be a hero.",
+    "keywords": [
+      "hero",
+      "family",
+      "multiverse",
+      "friendship"
+    ],
+    "imdb": "tt9362722",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "source_url": "https://www.imdb.com/title/tt9362722/",
+    "local_poster": "spider-verse.jpg"
+  },
+  {
+    "id": "arrival",
+    "title": "Arrival",
+    "year": 2016,
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Mystery"
+    ],
+    "runtime": 116,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Amy Adams",
+      "Jeremy Renner",
+      "Forest Whitaker"
+    ],
+    "poster": "/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg",
+    "description": "A linguist races to understand mysterious visitors from space, discovering that communication may change everything.",
+    "keywords": [
+      "space",
+      "time",
+      "science",
+      "language"
+    ],
+    "imdb": "tt2543164",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg",
+    "source_url": "https://www.imdb.com/title/tt2543164/",
+    "local_poster": "arrival.jpg"
+  },
+  {
+    "id": "martian",
+    "title": "The Martian",
+    "year": 2015,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "runtime": 144,
+    "director": "Ridley Scott",
+    "cast": [
+      "Matt Damon",
+      "Jessica Chastain",
+      "Kristen Wiig"
+    ],
+    "poster": "/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+    "description": "An astronaut stranded on Mars relies on ingenuity and determination while a team on Earth tries to bring him home.",
+    "keywords": [
+      "space",
+      "survival",
+      "science",
+      "hope"
+    ],
+    "imdb": "tt3659388",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+    "source_url": "https://www.imdb.com/title/tt3659388/",
+    "local_poster": "martian.jpg"
+  },
+  {
+    "id": "blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Thriller"
+    ],
+    "runtime": 164,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Ryan Gosling",
+      "Harrison Ford",
+      "Ana de Armas"
+    ],
+    "poster": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "description": "A young officer uncovers a secret that challenges the boundaries between artificial life and humanity.",
+    "keywords": [
+      "future",
+      "identity",
+      "detective",
+      "reality"
+    ],
+    "imdb": "tt1856101",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "source_url": "https://www.imdb.com/title/tt1856101/",
+    "local_poster": "blade-runner-2049.jpg"
+  },
+  {
+    "id": "grand-budapest",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Adventure"
+    ],
+    "runtime": 99,
+    "director": "Wes Anderson",
+    "cast": [
+      "Ralph Fiennes",
+      "Tony Revolori",
+      "Saoirse Ronan"
+    ],
+    "poster": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+    "description": "A charismatic hotel concierge and his young assistant become embroiled in a whimsical adventure involving a priceless painting.",
+    "keywords": [
+      "friendship",
+      "heist",
+      "hotel",
+      "history"
+    ],
+    "imdb": "tt2278388",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+    "source_url": "https://www.imdb.com/title/tt2278388/",
+    "local_poster": "grand-budapest.jpg"
+  },
+  {
+    "id": "forrest-gump",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "runtime": 142,
+    "director": "Robert Zemeckis",
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise"
+    ],
+    "poster": "/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "description": "An openhearted man recounts an extraordinary life shaped by chance, loyalty and an enduring love.",
+    "keywords": [
+      "life",
+      "love",
+      "hope",
+      "friendship"
+    ],
+    "imdb": "tt0109830",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "source_url": "https://www.imdb.com/title/tt0109830/",
+    "local_poster": "forrest-gump.jpg"
+  },
+  {
+    "id": "la-la-land",
+    "title": "La La Land",
+    "year": 2016,
+    "genres": [
+      "Romance",
+      "Drama",
+      "Music"
+    ],
+    "runtime": 128,
+    "director": "Damien Chazelle",
+    "cast": [
+      "Ryan Gosling",
+      "Emma Stone",
+      "John Legend"
+    ],
+    "poster": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+    "description": "An aspiring actress and a jazz pianist fall in love while pursuing their dreams in Los Angeles.",
+    "keywords": [
+      "love",
+      "music",
+      "dreams",
+      "art"
+    ],
+    "imdb": "tt3783958",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+    "source_url": "https://www.imdb.com/title/tt3783958/",
+    "local_poster": "la-la-land.jpg"
+  },
+  {
+    "id": "whiplash",
+    "title": "Whiplash",
+    "year": 2014,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "runtime": 107,
+    "director": "Damien Chazelle",
+    "cast": [
+      "Miles Teller",
+      "J.K. Simmons",
+      "Melissa Benoist"
+    ],
+    "poster": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "description": "A young jazz drummer pushes himself toward excellence under a demanding instructor whose methods test his limits.",
+    "keywords": [
+      "music",
+      "ambition",
+      "art",
+      "obsession"
+    ],
+    "imdb": "tt2582802",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "source_url": "https://www.imdb.com/title/tt2582802/",
+    "local_poster": "whiplash.jpg"
+  },
+  {
+    "id": "coco",
+    "title": "Coco",
+    "year": 2017,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Music"
+    ],
+    "runtime": 105,
+    "director": "Lee Unkrich, Adrian Molina",
+    "cast": [
+      "Anthony Gonzalez",
+      "Gael García Bernal",
+      "Benjamin Bratt"
+    ],
+    "poster": "/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+    "description": "A music-loving boy enters the Land of the Dead and learns the stories behind his family’s traditions.",
+    "keywords": [
+      "family",
+      "music",
+      "adventure",
+      "memory"
+    ],
+    "imdb": "tt2380307",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+    "source_url": "https://www.imdb.com/title/tt2380307/",
+    "local_poster": "coco.jpg"
+  },
+  {
+    "id": "inside-out",
+    "title": "Inside Out",
+    "year": 2015,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Adventure"
+    ],
+    "runtime": 95,
+    "director": "Pete Docter, Ronnie del Carmen",
+    "cast": [
+      "Amy Poehler",
+      "Phyllis Smith",
+      "Bill Hader"
+    ],
+    "poster": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+    "description": "Five emotions guide a young girl through the upheaval of moving to a new city.",
+    "keywords": [
+      "family",
+      "mind",
+      "friendship",
+      "growing up"
+    ],
+    "imdb": "tt2096673",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+    "source_url": "https://www.imdb.com/title/tt2096673/",
+    "local_poster": "inside-out.jpg"
+  },
+  {
+    "id": "prestige",
+    "title": "The Prestige",
+    "year": 2006,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "runtime": 130,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine"
+    ],
+    "poster": "/tRNlZbgNCNOpLpbPEz5L8G8A0JN.jpg",
+    "description": "Two rival magicians pursue the ultimate illusion, with their obsession leading to dangerous secrets.",
+    "keywords": [
+      "rivalry",
+      "secrets",
+      "science",
+      "obsession"
+    ],
+    "imdb": "tt0482571",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/tRNlZbgNCNOpLpbPEz5L8G8A0JN.jpg",
+    "source_url": "https://www.imdb.com/title/tt0482571/",
+    "local_poster": "prestige.jpg"
+  },
+  {
+    "id": "knives-out",
+    "title": "Knives Out",
+    "year": 2019,
+    "genres": [
+      "Mystery",
+      "Comedy",
+      "Crime"
+    ],
+    "runtime": 130,
+    "director": "Rian Johnson",
+    "cast": [
+      "Daniel Craig",
+      "Ana de Armas",
+      "Chris Evans"
+    ],
+    "poster": "/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+    "description": "A detective investigates a celebrated novelist’s death and untangles a web of competing family stories.",
+    "keywords": [
+      "detective",
+      "family",
+      "secrets",
+      "crime"
+    ],
+    "imdb": "tt8946378",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+    "source_url": "https://www.imdb.com/title/tt8946378/",
+    "local_poster": "knives-out.jpg"
+  },
+  {
+    "id": "mad-max-fury-road",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "runtime": 120,
+    "director": "George Miller",
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron",
+      "Nicholas Hoult"
+    ],
+    "poster": "/hA2ple9q4qnwxp3hKVNhroipsir.jpg",
+    "description": "In a harsh wasteland, a lone wanderer joins a daring escape from a tyrant’s fortress.",
+    "keywords": [
+      "desert",
+      "survival",
+      "future",
+      "chase"
+    ],
+    "imdb": "tt1392190",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg",
+    "source_url": "https://www.imdb.com/title/tt1392190/",
+    "local_poster": "mad-max-fury-road.jpg"
+  },
+  {
+    "id": "get-out",
+    "title": "Get Out",
+    "year": 2017,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "runtime": 104,
+    "director": "Jordan Peele",
+    "cast": [
+      "Daniel Kaluuya",
+      "Allison Williams",
+      "Bradley Whitford"
+    ],
+    "poster": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+    "description": "A weekend visit with his girlfriend’s family leads a young man to notice increasingly disturbing secrets.",
+    "keywords": [
+      "secrets",
+      "society",
+      "mind",
+      "survival"
+    ],
+    "imdb": "tt5052448",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+    "source_url": "https://www.imdb.com/title/tt5052448/",
+    "local_poster": "get-out.jpg"
+  },
+  {
+    "id": "quiet-place",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "runtime": 90,
+    "director": "John Krasinski",
+    "cast": [
+      "Emily Blunt",
+      "John Krasinski",
+      "Millicent Simmonds"
+    ],
+    "poster": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+    "description": "A family survives in silence in a world where dangerous creatures hunt through sound.",
+    "keywords": [
+      "family",
+      "survival",
+      "future",
+      "creatures"
+    ],
+    "imdb": "tt6644200",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+    "source_url": "https://www.imdb.com/title/tt6644200/",
+    "local_poster": "quiet-place.jpg"
+  },
+  {
+    "id": "everything-everywhere",
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genres": [
+      "Sci-Fi",
+      "Comedy",
+      "Adventure"
+    ],
+    "runtime": 139,
+    "director": "Daniel Kwan, Daniel Scheinert",
+    "cast": [
+      "Michelle Yeoh",
+      "Stephanie Hsu",
+      "Ke Huy Quan"
+    ],
+    "poster": "/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+    "description": "A stressed laundromat owner discovers alternate versions of her life while trying to protect her family.",
+    "keywords": [
+      "multiverse",
+      "family",
+      "identity",
+      "reality"
+    ],
+    "imdb": "tt6710474",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+    "source_url": "https://www.imdb.com/title/tt6710474/",
+    "local_poster": "everything-everywhere.jpg"
+  },
+  {
+    "id": "barbie",
+    "title": "Barbie",
+    "year": 2023,
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Fantasy"
+    ],
+    "runtime": 114,
+    "director": "Greta Gerwig",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "America Ferrera"
+    ],
+    "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+    "description": "Barbie ventures from her perfectly styled home into the real world and questions what perfection means.",
+    "keywords": [
+      "identity",
+      "society",
+      "friendship",
+      "reality"
+    ],
+    "imdb": "tt1517268",
+    "language": "English",
+    "poster_source": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+    "source_url": "https://www.imdb.com/title/tt1517268/",
+    "local_poster": "barbie.jpg"
+  },
+  {
+    "id": "3-idiots",
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "education",
+      "ambition",
+      "engineering"
+    ],
+    "description": "Three engineering students challenge academic pressure and discover what success really means.",
+    "runtime": 171,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Aamir Khan",
+      "R. Madhavan",
+      "Sharman Joshi",
+      "Kareena Kapoor",
+      "Boman Irani"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/3_idiots_poster.jpg/250px-3_idiots_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/3_Idiots",
+    "imdb": "tt1187043",
+    "local_poster": "3-idiots.jpg"
+  },
+  {
+    "id": "dangal",
+    "title": "Dangal",
+    "year": 2016,
+    "language": "Hindi",
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "keywords": [
+      "family",
+      "wrestling",
+      "ambition",
+      "sport"
+    ],
+    "description": "A former wrestler trains his daughters to compete in a sport normally dominated by men.",
+    "runtime": 161,
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Aamir Khan",
+      "Sakshi Tanwar",
+      "Fatima Sana Shaikh",
+      "Zaira Wasim",
+      "Sanya Malhotra"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Dangal_Poster.jpg/250px-Dangal_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+    "imdb": "tt5074352",
+    "local_poster": "dangal.jpg"
+  },
+  {
+    "id": "lagaan",
+    "title": "Lagaan",
+    "year": 2001,
+    "language": "Hindi",
+    "genres": [
+      "Drama",
+      "History",
+      "Sport"
+    ],
+    "keywords": [
+      "village",
+      "cricket",
+      "colonialism",
+      "underdog"
+    ],
+    "description": "A village wagers its future on a cricket match against colonial officials.",
+    "runtime": 233,
+    "director": "Ashutosh Gowariker",
+    "cast": [
+      "Aamir Khan",
+      "Gracy Singh",
+      "Rachel Shelley",
+      "Paul Blackthorne"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Lagaan.jpg/250px-Lagaan.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Lagaan",
+    "imdb": "tt0169102",
+    "local_poster": "lagaan.jpg"
+  },
+  {
+    "id": "sholay",
+    "title": "Sholay",
+    "year": 1975,
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "revenge",
+      "village",
+      "justice"
+    ],
+    "description": "Two friends are hired to protect a village from a notorious bandit.",
+    "runtime": 204,
+    "director": "Ramesh Sippy",
+    "cast": [
+      "Dharmendra",
+      "Sanjeev Kumar",
+      "Hema Malini",
+      "Amitabh Bachchan",
+      "Jaya Bhaduri"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/52/Sholay-poster.jpg/250px-Sholay-poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Sholay",
+    "imdb": "tt0073707",
+    "local_poster": "sholay.jpg"
+  },
+  {
+    "id": "swades",
+    "title": "Swades",
+    "year": 2004,
+    "language": "Hindi",
+    "genres": [
+      "Drama"
+    ],
+    "keywords": [
+      "village",
+      "community",
+      "science",
+      "identity"
+    ],
+    "description": "An engineer returns to India and discovers a new sense of purpose through a rural community.",
+    "runtime": 195,
+    "director": "Ashutosh Gowariker",
+    "cast": [
+      "Shah Rukh Khan",
+      "Gayatri Joshi",
+      "Kishori Ballal"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Swades_poster.jpg/250px-Swades_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Swades",
+    "imdb": "tt0367110",
+    "local_poster": "swades.jpg"
+  },
+  {
+    "id": "taare-zameen-par",
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "language": "Hindi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "education",
+      "art",
+      "empathy"
+    ],
+    "description": "A caring teacher helps a misunderstood child find confidence in his talents.",
+    "runtime": 164,
+    "director": "Aamir Khan",
+    "cast": [
+      "Darsheel Safary",
+      "Aamir Khan",
+      "Tisca Chopra",
+      "Vipin Sharma",
+      "Tanay Chheda"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Taare_Zameen_Par_Like_Stars_on_Earth_poster.png/250px-Taare_Zameen_Par_Like_Stars_on_Earth_poster.png",
+    "source_url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+    "imdb": "tt0986264",
+    "local_poster": "taare-zameen-par.png"
+  },
+  {
+    "id": "zindagi-na-milegi-dobara",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "language": "Hindi",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "travel",
+      "life",
+      "relationships"
+    ],
+    "description": "Three friends embark on a road trip that challenges their fears and priorities.",
+    "runtime": 154,
+    "director": "Zoya Akhtar",
+    "cast": [
+      "Hrithik Roshan",
+      "Abhay Deol",
+      "Farhan Akhtar",
+      "Katrina Kaif",
+      "Kalki Koechlin"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Zindagi_Na_Milegi_Dobara.jpg/250px-Zindagi_Na_Milegi_Dobara.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara",
+    "imdb": "tt1562872",
+    "local_poster": "zindagi-na-milegi-dobara.jpg"
+  },
+  {
+    "id": "dil-chahta-hai",
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "friendship",
+      "relationships",
+      "growing up",
+      "love"
+    ],
+    "description": "Three longtime friends navigate adult life, changing relationships and personal growth.",
+    "runtime": 185,
+    "director": "Farhan Akhtar",
+    "cast": [
+      "Aamir Khan",
+      "Saif Ali Khan",
+      "Akshaye Khanna",
+      "Preity Zinta",
+      "Sonali Kulkarni"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/Dil_Chahta_Hai.jpg/250px-Dil_Chahta_Hai.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+    "imdb": "tt0292490",
+    "local_poster": "dil-chahta-hai.jpg"
+  },
+  {
+    "id": "drishyam",
+    "title": "Drishyam",
+    "year": 2015,
+    "language": "Hindi",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "keywords": [
+      "family",
+      "secrets",
+      "investigation",
+      "justice"
+    ],
+    "description": "A devoted father must use his wits to protect his family after a serious incident.",
+    "runtime": 163,
+    "director": "Nishikant Kamat",
+    "cast": [
+      "Ajay Devgn",
+      "Tabu",
+      "Shriya Saran",
+      "Ishita Dutta",
+      "Mrunal Jadhav"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/Drishyam_2015_film.jpg/250px-Drishyam_2015_film.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+    "imdb": "tt4430212",
+    "local_poster": "drishyam.jpg"
+  },
+  {
+    "id": "drishyam-2",
+    "title": "Drishyam 2",
+    "year": 2022,
+    "language": "Hindi",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "keywords": [
+      "family",
+      "secrets",
+      "investigation",
+      "justice"
+    ],
+    "description": "A reopened investigation threatens a family whose past refuses to stay buried.",
+    "runtime": 142,
+    "director": "Abhishek Pathak",
+    "cast": [
+      "Ajay Devgn",
+      "Akshaye Khanna",
+      "Tabu",
+      "Shriya Saran",
+      "Ishita Dutta"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Drishyam_2_2022_film_poster.jpg/250px-Drishyam_2_2022_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+    "imdb": "tt15501640",
+    "local_poster": "drishyam-2.jpg"
+  },
+  {
+    "id": "andhadhun",
+    "title": "Andhadhun",
+    "year": 2018,
+    "language": "Hindi",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Comedy"
+    ],
+    "keywords": [
+      "music",
+      "secrets",
+      "crime",
+      "deception"
+    ],
+    "description": "A pianist becomes entangled in a series of crimes and increasingly dangerous misunderstandings.",
+    "runtime": 138,
+    "director": "Sriram Raghavan",
+    "cast": [
+      "Tabu",
+      "Ayushmann Khurrana",
+      "Radhika Apte",
+      "Anil Dhawan"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/Andhadhun_poster.jpg/250px-Andhadhun_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Andhadhun",
+    "imdb": "tt8108198",
+    "local_poster": "andhadhun.jpg"
+  },
+  {
+    "id": "queen",
+    "title": "Queen",
+    "year": 2014,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "travel",
+      "independence",
+      "confidence",
+      "identity"
+    ],
+    "description": "A young woman takes a solo honeymoon and discovers independence and friendship.",
+    "runtime": 146,
+    "director": "Vikas Bahl",
+    "cast": [
+      "Kangana Ranaut",
+      "Rajkummar Rao",
+      "Lisa Haydon"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/QueenMoviePoster7thMarch.jpg/250px-QueenMoviePoster7thMarch.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+    "imdb": "tt3322420",
+    "local_poster": "queen.jpg"
+  },
+  {
+    "id": "kahaani",
+    "title": "Kahaani",
+    "year": 2012,
+    "language": "Hindi",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "keywords": [
+      "investigation",
+      "secrets",
+      "city",
+      "identity"
+    ],
+    "description": "A pregnant woman searches Kolkata for her missing husband while uncovering a larger mystery.",
+    "runtime": 122,
+    "director": "Sujoy Ghosh",
+    "cast": [
+      "Vidya Balan",
+      "Parambrata Chatterjee",
+      "Nawazuddin Siddiqui",
+      "Indraneil Sengupta",
+      "Saswata Chatterjee"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Kahaani_poster.jpg/250px-Kahaani_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Kahaani",
+    "imdb": "tt1821480",
+    "local_poster": "kahaani.jpg"
+  },
+  {
+    "id": "barfi",
+    "title": "Barfi!",
+    "year": 2012,
+    "language": "Hindi",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "love",
+      "friendship",
+      "disability",
+      "life"
+    ],
+    "description": "Three unusual companions find connection and happiness despite life’s complications.",
+    "runtime": 150,
+    "director": "Anurag Basu",
+    "cast": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra",
+      "Ileana D'Cruz"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2e/Barfi%21_poster.jpg/250px-Barfi%21_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Barfi!",
+    "imdb": "tt2082197",
+    "local_poster": "barfi.jpg"
+  },
+  {
+    "id": "pk",
+    "title": "PK",
+    "year": 2014,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "keywords": [
+      "society",
+      "faith",
+      "alien",
+      "identity"
+    ],
+    "description": "An outsider asks innocent questions that challenge everyday social and religious assumptions.",
+    "runtime": 152,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Aamir Khan",
+      "Anushka Sharma",
+      "Sushant Singh Rajput",
+      "Boman Irani",
+      "Saurabh Shukla"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/PK_poster.jpg/250px-PK_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/PK_(film)",
+    "imdb": "tt2338151",
+    "local_poster": "pk.jpg"
+  },
+  {
+    "id": "hera-pheri",
+    "title": "Hera Pheri",
+    "year": 2000,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "keywords": [
+      "friendship",
+      "money",
+      "misunderstanding",
+      "heist"
+    ],
+    "description": "Three cash-strapped men stumble into a kidnapping scheme through a mistaken phone call.",
+    "runtime": 138,
+    "director": "Priyadarshan",
+    "cast": [
+      "Akshay Kumar",
+      "Suniel Shetty",
+      "Paresh Rawal",
+      "Tabu",
+      "Om Puri"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/a/a5/Hera_Pheri_2000_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)",
+    "imdb": "tt0242519",
+    "local_poster": "hera-pheri.jpg"
+  },
+  {
+    "id": "bhool-bhulaiyaa",
+    "title": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "language": "Hindi",
+    "genres": [
+      "Horror",
+      "Comedy",
+      "Mystery"
+    ],
+    "keywords": [
+      "psychology",
+      "secrets",
+      "haunted",
+      "mystery"
+    ],
+    "description": "A doctor investigates strange occurrences in an old palace.",
+    "runtime": 154,
+    "director": "Priyadarshan",
+    "cast": [
+      "Akshay Kumar",
+      "Vidya Balan",
+      "Shiney Ahuja",
+      "Ameesha Patel",
+      "Paresh Rawal"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6f/Bhool_bhulaiyaa.jpg/250px-Bhool_bhulaiyaa.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Bhool_Bhulaiyaa",
+    "imdb": "tt0995031",
+    "local_poster": "bhool-bhulaiyaa.jpg"
+  },
+  {
+    "id": "stree",
+    "title": "Stree",
+    "year": 2018,
+    "language": "Hindi",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "keywords": [
+      "folklore",
+      "supernatural",
+      "village",
+      "friendship"
+    ],
+    "description": "A small town confronts a mysterious supernatural threat with humor and unlikely bravery.",
+    "runtime": 127,
+    "director": "Amar Kaushik",
+    "cast": [
+      "Shraddha Kapoor",
+      "Rajkummar Rao",
+      "Pankaj Tripathi",
+      "Aparshakti Khurana",
+      "Abhishek Banerjee"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/Stree_-_2018_Movie_Poster.jpg/250px-Stree_-_2018_Movie_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Stree_(2018_film)",
+    "imdb": "tt8108202",
+    "local_poster": "stree.jpg"
+  },
+  {
+    "id": "tumbbad",
+    "title": "Tumbbad",
+    "year": 2018,
+    "language": "Hindi",
+    "genres": [
+      "Horror",
+      "Fantasy",
+      "Drama"
+    ],
+    "keywords": [
+      "folklore",
+      "greed",
+      "supernatural",
+      "treasure"
+    ],
+    "description": "A man’s obsession with hidden wealth exposes his family to a terrifying ancient legend.",
+    "runtime": 108,
+    "director": "Rahi Anil Barve",
+    "cast": [
+      "Sohum Shah"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Tumbbad_poster.jpg/250px-Tumbbad_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Tumbbad",
+    "imdb": "tt8239946",
+    "local_poster": "tumbbad.jpg"
+  },
+  {
+    "id": "bajrangi-bhaijaan",
+    "title": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "language": "Hindi",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Comedy"
+    ],
+    "keywords": [
+      "kindness",
+      "childhood",
+      "journey",
+      "family"
+    ],
+    "description": "A generous man undertakes a difficult journey to reunite a lost child with her family.",
+    "runtime": 159,
+    "director": "Kabir Khan",
+    "cast": [
+      "Salman Khan",
+      "Harshaali Malhotra",
+      "Kareena Kapoor Khan Nawazuddin Siddiqui"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/Bajrangi_Bhaijaan_Poster.jpg/250px-Bajrangi_Bhaijaan_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+    "imdb": "tt3863552",
+    "local_poster": "bajrangi-bhaijaan.jpg"
+  },
+  {
+    "id": "chak-de-india",
+    "title": "Chak De! India",
+    "year": 2007,
+    "language": "Hindi",
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "keywords": [
+      "teamwork",
+      "hockey",
+      "ambition",
+      "redemption"
+    ],
+    "description": "A former hockey player coaches a national women’s team toward a shared dream.",
+    "runtime": 149,
+    "director": "Shimit Amin",
+    "cast": [
+      "Shah Rukh Khan"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Chak_De%21_India.jpg/250px-Chak_De%21_India.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+    "imdb": "tt0871510",
+    "local_poster": "chak-de-india.jpg"
+  },
+  {
+    "id": "gully-boy",
+    "title": "Gully Boy",
+    "year": 2019,
+    "language": "Hindi",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "keywords": [
+      "music",
+      "ambition",
+      "identity",
+      "city"
+    ],
+    "description": "A young aspiring rapper uses music to express himself and challenge his circumstances.",
+    "runtime": 153,
+    "director": "Zoya Akhtar",
+    "cast": [
+      "Ranveer Singh",
+      "Alia Bhatt",
+      "Siddhant Chaturvedi",
+      "Vijay Varma"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/07/Gully_Boy_poster.jpg/250px-Gully_Boy_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Gully_Boy",
+    "imdb": "tt2395469",
+    "local_poster": "gully-boy.jpg"
+  },
+  {
+    "id": "rockstar",
+    "title": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Music"
+    ],
+    "keywords": [
+      "music",
+      "love",
+      "ambition",
+      "loss"
+    ],
+    "description": "An aspiring musician’s love and heartbreak transform his life and art.",
+    "runtime": 159,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Ranbir Kapoor",
+      "Nargis Fakhri",
+      "Shammi Kapoor"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/68/Rockstar-Movie-Poster.jpg/250px-Rockstar-Movie-Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+    "imdb": "tt1839596",
+    "local_poster": "rockstar.jpg"
+  },
+  {
+    "id": "jab-we-met",
+    "title": "Jab We Met",
+    "year": 2007,
+    "language": "Hindi",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "travel",
+      "love",
+      "friendship",
+      "life"
+    ],
+    "description": "A chance encounter on a train changes the lives of two very different people.",
+    "runtime": 142,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Kareena Kapoor",
+      "Shahid Kapoor"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9f/Jab_We_Met_Poster.jpg/250px-Jab_We_Met_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jab_We_Met",
+    "imdb": "tt1093370",
+    "local_poster": "jab-we-met.jpg"
+  },
+  {
+    "id": "12th-fail",
+    "title": "12th Fail",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": [
+      "Drama"
+    ],
+    "keywords": [
+      "education",
+      "ambition",
+      "perseverance",
+      "career"
+    ],
+    "description": "A determined student confronts hardship while pursuing a dream of public service.",
+    "runtime": 146,
+    "director": "Vidhu Vinod Chopra",
+    "cast": [
+      "Vikrant Massey",
+      "Medha Shankr",
+      "Anant Joshi",
+      "Anshumaan Pushkar",
+      "Priyanshu Chatterjee"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/12th_Fail_poster.jpeg/250px-12th_Fail_poster.jpeg",
+    "source_url": "https://en.wikipedia.org/wiki/12th_Fail",
+    "imdb": "tt23849204",
+    "local_poster": "12th-fail.jpg"
+  },
+  {
+    "id": "article-15",
+    "title": "Article 15",
+    "year": 2019,
+    "language": "Hindi",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "keywords": [
+      "justice",
+      "society",
+      "investigation",
+      "discrimination"
+    ],
+    "description": "A young police officer confronts entrenched social inequality while investigating a crime.",
+    "runtime": 130,
+    "director": "Anubhav Sinha",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Nassar",
+      "Manoj Pahwa",
+      "Kumud Mishra",
+      "Isha Talwar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/Article_15_Poster.jpg/250px-Article_15_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Article_15_(film)",
+    "imdb": "tt10324144",
+    "local_poster": "article-15.jpg"
+  },
+  {
+    "id": "om-shanti-om",
+    "title": "Om Shanti Om",
+    "year": 2007,
+    "language": "Hindi",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Fantasy"
+    ],
+    "keywords": [
+      "cinema",
+      "rebirth",
+      "love",
+      "revenge"
+    ],
+    "description": "A film enthusiast’s dreams of stardom and love span two lifetimes.",
+    "runtime": 171,
+    "director": "Farah Khan",
+    "cast": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "Arjun Rampal",
+      "Shreyas Talpade",
+      "Kirron Kher"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Om_Shanti_Om.jpg/250px-Om_Shanti_Om.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Om_Shanti_Om",
+    "imdb": "tt1024943",
+    "local_poster": "om-shanti-om.jpg"
+  },
+  {
+    "id": "koi-mil-gaya",
+    "title": "Koi... Mil Gaya",
+    "year": 2003,
+    "language": "Hindi",
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "alien",
+      "friendship",
+      "science",
+      "childhood"
+    ],
+    "description": "A kind young man forms an unexpected bond with an extraterrestrial visitor.",
+    "runtime": 157,
+    "director": "Rakesh Roshan",
+    "cast": [
+      "Hrithik Roshan",
+      "Preity Zinta",
+      "Rekha",
+      "Rakesh Roshan",
+      "Prem Chopra"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/Koi..._Mil_Gaya_poster.jpg/250px-Koi..._Mil_Gaya_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+    "imdb": "tt0254481",
+    "local_poster": "koi-mil-gaya.jpg"
+  },
+  {
+    "id": "jawan",
+    "title": "Jawan",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "keywords": [
+      "justice",
+      "hero",
+      "society",
+      "revenge"
+    ],
+    "description": "A determined vigilante challenges corruption while confronting a complicated family history.",
+    "runtime": 169,
+    "director": "Atlee",
+    "cast": [
+      "Shah Rukh Khan",
+      "Vijay Sethupathi",
+      "Nayanthara",
+      "Priyamani",
+      "Sanya Malhotra"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/39/Jawan_film_poster.jpg/250px-Jawan_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+    "imdb": "tt15354916",
+    "local_poster": "jawan.jpg"
+  },
+  {
+    "id": "pathaan",
+    "title": "Pathaan",
+    "year": 2023,
+    "language": "Hindi",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Adventure"
+    ],
+    "keywords": [
+      "spy",
+      "mission",
+      "hero",
+      "international"
+    ],
+    "description": "An intelligence agent returns to face a dangerous threat to national security.",
+    "runtime": 146,
+    "director": "Siddharth Anand",
+    "cast": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "John Abraham",
+      "Dimple Kapadia",
+      "Ashutosh Rana"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/c/c3/Pathaan_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Pathaan_(film)",
+    "imdb": "tt12844910",
+    "local_poster": "pathaan.jpg"
+  },
+  {
+    "id": "english-vinglish",
+    "title": "English Vinglish",
+    "year": 2012,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "confidence",
+      "family",
+      "language",
+      "identity"
+    ],
+    "description": "A homemaker takes language classes while finding confidence and self-respect.",
+    "runtime": 134,
+    "director": "Gauri Shinde",
+    "cast": [
+      "Sridevi",
+      "Adil Hussain",
+      "Mehdi Nebbou",
+      "Priya Anand"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/English_Vinglish_poster.jpg/250px-English_Vinglish_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/English_Vinglish",
+    "imdb": "tt2181931",
+    "local_poster": "english-vinglish.jpg"
+  },
+  {
+    "id": "piku",
+    "title": "Piku",
+    "year": 2015,
+    "language": "Hindi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "family",
+      "travel",
+      "relationships",
+      "aging"
+    ],
+    "description": "A road trip forces a daughter and her aging father to navigate their complicated bond.",
+    "runtime": 122,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "Deepika Padukone",
+      "Amitabh Bachchan",
+      "Irrfan Khan",
+      "Jishu Sengupta",
+      "Mousumi Chatterjee"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/Piku.jpg/250px-Piku.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Piku",
+    "imdb": "tt3767372",
+    "local_poster": "piku.jpg"
+  },
+  {
+    "id": "sairat",
+    "title": "Sairat",
+    "year": 2016,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "keywords": [
+      "love",
+      "village",
+      "discrimination",
+      "family"
+    ],
+    "description": "Two students fall in love despite social divisions and family opposition.",
+    "runtime": 174,
+    "director": "Nagraj Manjule",
+    "cast": [
+      "Rinku Rajguru",
+      "Akash Thosar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/Sairat_Marathi_Film_Poster.jpg/250px-Sairat_Marathi_Film_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Sairat",
+    "imdb": "tt5312232",
+    "local_poster": "sairat.jpg"
+  },
+  {
+    "id": "natsamrat",
+    "title": "Natsamrat",
+    "year": 2016,
+    "language": "Marathi",
+    "genres": [
+      "Drama"
+    ],
+    "keywords": [
+      "theatre",
+      "aging",
+      "family",
+      "loss"
+    ],
+    "description": "A retired stage actor faces difficult changes in his family life while reflecting on his career.",
+    "runtime": 166,
+    "director": "Mahesh Manjrekar",
+    "cast": [
+      "Nana Patekar",
+      "Medha Manjrekar",
+      "Vikram Gokhale",
+      "Mrunmayee Deshpande",
+      "Sunil Barve"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/Natsamrat_2016_Marathi_film_poster.jpg/250px-Natsamrat_2016_Marathi_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Natsamrat",
+    "imdb": "tt5311546",
+    "local_poster": "natsamrat.jpg"
+  },
+  {
+    "id": "fandry",
+    "title": "Fandry",
+    "year": 2013,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "village",
+      "discrimination",
+      "childhood",
+      "love"
+    ],
+    "description": "A village teenager experiences first love amid deeply rooted social prejudice.",
+    "runtime": 104,
+    "director": "Nagraj Manjule",
+    "cast": [
+      "Kishor Kadam",
+      "Somnath Awghade",
+      "Suraj Pawar",
+      "Chhaya Kadam",
+      "Nagraj Manjule"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Nagraj_Manjule_Film_Poster_Fandry.jpg/250px-Nagraj_Manjule_Film_Poster_Fandry.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Fandry",
+    "imdb": "tt2827320",
+    "local_poster": "fandry.jpg"
+  },
+  {
+    "id": "katyar-kaljat-ghusali",
+    "title": "Katyar Kaljat Ghusali",
+    "year": 2015,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "keywords": [
+      "classical music",
+      "rivalry",
+      "ambition",
+      "art"
+    ],
+    "description": "Rival classical singers and their students navigate pride, talent and the meaning of music.",
+    "runtime": 162,
+    "director": "Subodh Bhave",
+    "cast": [
+      "Sachin Pilgaonkar",
+      "Shankar Mahadevan",
+      "Subodh Bhave"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/35/Katyar_Kaljat_Ghusali_%28film%29.jpg/250px-Katyar_Kaljat_Ghusali_%28film%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Katyar_Kaljat_Ghusali_(film)",
+    "imdb": "tt5190958",
+    "local_poster": "katyar-kaljat-ghusali.jpg"
+  },
+  {
+    "id": "killa",
+    "title": "Killa",
+    "year": 2014,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "friendship",
+      "grief",
+      "growing up"
+    ],
+    "description": "A boy moves to a coastal town and learns to cope with loneliness and change.",
+    "runtime": 107,
+    "director": "Avinash Arun",
+    "cast": [
+      "Archit Devadhar",
+      "Parth Bhalerao",
+      "Gaurish Gawade",
+      "Atharva Upasni",
+      "Amruta Subhash"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/Killa_Film_Poster.jpg/250px-Killa_Film_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Killa_(film)",
+    "imdb": "tt3341582",
+    "local_poster": "killa.jpg"
+  },
+  {
+    "id": "court",
+    "title": "Court",
+    "year": 2014,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "keywords": [
+      "justice",
+      "society",
+      "courtroom",
+      "law"
+    ],
+    "description": "A seemingly ordinary court case reveals the workings and contradictions of institutions.",
+    "runtime": 116,
+    "director": "Chaitanya Tamhane",
+    "cast": [
+      "Vira Sathidar",
+      "Vivek Gomber",
+      "Geetanjali Kulkarni",
+      "Pradeep Joshi",
+      "Usha Bane"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/b/b2/Court_%28film%29_POSTER.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Court_(2014_film)",
+    "imdb": "tt3717068",
+    "local_poster": "court.jpg"
+  },
+  {
+    "id": "shwaas",
+    "title": "Shwaas",
+    "year": 2004,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "family",
+      "health",
+      "hope"
+    ],
+    "description": "A grandfather accompanies his young grandson through a difficult medical journey.",
+    "runtime": 107,
+    "director": "Sandeep Sawant",
+    "cast": [
+      "Arun Nalawade",
+      "Ashwin Chitale",
+      "Sandeep Kulkarni",
+      "Amruta Subhash"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Shwaas1.jpg/250px-Shwaas1.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Shwaas",
+    "imdb": "tt0396962",
+    "local_poster": "shwaas.jpg"
+  },
+  {
+    "id": "harishchandrachi-factory",
+    "title": "Harishchandrachi Factory",
+    "year": 2009,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "History"
+    ],
+    "keywords": [
+      "cinema",
+      "history",
+      "creativity",
+      "ambition"
+    ],
+    "description": "A determined pioneer works to make one of India’s earliest feature films.",
+    "runtime": 96,
+    "director": "Paresh Mokashi",
+    "cast": [
+      "Nandu Madhav",
+      "Vibhavari Deshpande"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Harishchandrachi_Factory%2C_2009_film_poster.jpg/250px-Harishchandrachi_Factory%2C_2009_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+    "imdb": "tt1524539",
+    "local_poster": "harishchandrachi-factory.jpg"
+  },
+  {
+    "id": "balak-palak",
+    "title": "Balak Palak",
+    "year": 2013,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "education",
+      "growing up",
+      "childhood"
+    ],
+    "description": "Four curious teenagers navigate questions about growing up and communication.",
+    "runtime": 109,
+    "director": "Ravi Jadhav",
+    "cast": [
+      "Shashwati Pimplikar",
+      "Madan Deodhar",
+      "Bhagyashree Shankpal",
+      "Rohit Phalke",
+      "Prathamesh Parab"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cd/Balak_Palak_Poster.jpg/250px-Balak_Palak_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Balak_Palak",
+    "imdb": "tt2391492",
+    "local_poster": "balak-palak.jpg"
+  },
+  {
+    "id": "timepass",
+    "title": "Timepass",
+    "year": 2014,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "keywords": [
+      "first love",
+      "friendship",
+      "teenage",
+      "relationships"
+    ],
+    "description": "Two young people from contrasting backgrounds experience the excitement of first love.",
+    "runtime": 143,
+    "director": "Ravi Jadhav",
+    "cast": [
+      "Prathamesh Parab",
+      "Ketaki Mategaonkar",
+      "Bhushan Pradhan",
+      "Urmila Kothare"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Timepass_%28film%29.jpg/250px-Timepass_%28film%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Timepass_(film)",
+    "imdb": "tt3446426",
+    "local_poster": "timepass.jpg"
+  },
+  {
+    "id": "duniyadari",
+    "title": "Duniyadari",
+    "year": 2013,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comedy"
+    ],
+    "keywords": [
+      "college",
+      "friendship",
+      "love",
+      "nostalgia"
+    ],
+    "description": "College friendships and romantic complications shape a young man’s formative years.",
+    "runtime": 148,
+    "director": "Sanjay Jadhav",
+    "cast": [
+      "Swapnil Joshi",
+      "Ankush Chaudhari",
+      "Urmila Kanitkar Kothare",
+      "Sai Tamhankar",
+      "Jitendra Joshi"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Duniyadari_poster.jpg/250px-Duniyadari_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Duniyadari",
+    "imdb": "tt3121604",
+    "local_poster": "duniyadari.jpg"
+  },
+  {
+    "id": "mumbai-pune-mumbai",
+    "title": "Mumbai Pune Mumbai",
+    "year": 2010,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "keywords": [
+      "travel",
+      "love",
+      "city",
+      "relationships"
+    ],
+    "description": "Two strangers spend a day together in Pune, gradually discovering their differences and connections.",
+    "runtime": 101,
+    "director": "Satish Rajwade",
+    "cast": [
+      "Swapnil Joshi",
+      "Mukta Barve"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Mumbai-Pune-Mumbai.jpg/250px-Mumbai-Pune-Mumbai.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Mumbai-Pune-Mumbai",
+    "imdb": "tt1822266",
+    "local_poster": "mumbai-pune-mumbai.jpg"
+  },
+  {
+    "id": "chi-va-chi-sau-ka",
+    "title": "Chi Va Chi Sau Ka",
+    "year": 2017,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "keywords": [
+      "marriage",
+      "relationships",
+      "independence",
+      "family"
+    ],
+    "description": "Two prospective partners test compatibility while questioning traditional expectations.",
+    "runtime": 136,
+    "director": "Paresh Mokashi",
+    "cast": [
+      "Lalit Prabhakar",
+      "Mrinmayee Godbole",
+      "Supriya Pathare",
+      "Pradeep Joshi",
+      "Jyoti Subhash"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Chi_Va_Chi_Sau_Ka_-_Movie_Poster.jpg/250px-Chi_Va_Chi_Sau_Ka_-_Movie_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Chi_Va_Chi_Sau_Ka",
+    "imdb": "tt6912552",
+    "local_poster": "chi-va-chi-sau-ka.jpg"
+  },
+  {
+    "id": "muramba",
+    "title": "Muramba",
+    "year": 2017,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "breakup",
+      "family",
+      "love",
+      "relationships"
+    ],
+    "description": "A young man and his parents reflect on a relationship after a sudden breakup.",
+    "runtime": 128,
+    "director": "Varun Narvekar",
+    "cast": [
+      "Mithila Palkar",
+      "Amey Wagh"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/1/1c/Muramba_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Muramba",
+    "imdb": "tt7155460",
+    "local_poster": "muramba.jpg",
+    "runtime_source": "https://www.imdb.com/title/tt7155460/technical/"
+  },
+  {
+    "id": "elizabeth-ekadashi",
+    "title": "Elizabeth Ekadashi",
+    "year": 2014,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "friendship",
+      "faith",
+      "kindness"
+    ],
+    "description": "Children in a pilgrimage town find creative ways to help their family.",
+    "runtime": 90,
+    "director": "Paresh Mokashi",
+    "cast": [
+      "Shrirang Mahajan",
+      "Sayali Bhandarkavathekar",
+      "Pushkar Lonarkar",
+      "Nandita Patkar",
+      "Vanmala Kinikar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Elizabeth_Ekadashi_Film_Poster.jpg/250px-Elizabeth_Ekadashi_Film_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Elizabeth_Ekadashi",
+    "imdb": "tt4203824",
+    "local_poster": "elizabeth-ekadashi.jpg"
+  },
+  {
+    "id": "ventilator",
+    "title": "Ventilator",
+    "year": 2016,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "family",
+      "relationships",
+      "community",
+      "health"
+    ],
+    "description": "A family gathers when an elderly relative falls ill, revealing affectionate chaos and conflicts.",
+    "runtime": 130,
+    "director": "Rajesh Mapuskar",
+    "cast": [
+      "Ashutosh Gowariker",
+      "Jitendra Joshi",
+      "Sulbha Arya",
+      "Sukanya Kulkarni"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0d/Ventilator_Poster.jpg/250px-Ventilator_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Ventilator_(2016_film)",
+    "imdb": "tt6120548",
+    "local_poster": "ventilator.jpg"
+  },
+  {
+    "id": "naal",
+    "title": "Naal",
+    "year": 2018,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "family",
+      "identity",
+      "village"
+    ],
+    "description": "A curious village boy discovers unexpected truths about his family and belonging.",
+    "runtime": 117,
+    "director": "Sudhakar Reddy Yakkanti",
+    "cast": [
+      "Shrinivas Pokale",
+      "Nagraj Manjule",
+      "Devika Daftardar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/Naal_Marathi_Film_Poster.jpg/250px-Naal_Marathi_Film_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Naal_(film)",
+    "imdb": "tt9130246",
+    "local_poster": "naal.jpg"
+  },
+  {
+    "id": "naal-2",
+    "title": "Naal 2",
+    "year": 2023,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "childhood",
+      "family",
+      "identity",
+      "journey"
+    ],
+    "description": "A young boy’s journey expands his understanding of family and emotional bonds.",
+    "runtime": 117,
+    "director": "Sudhakar Reddy Yakkanti",
+    "cast": [
+      "Shrinivas Pokale",
+      "Nagraj Manjule",
+      "Devika Daftardar",
+      "Deepti Devi",
+      "Jitendra Joshi"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a9/Naal_2_film.jpg/250px-Naal_2_film.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Naal_2",
+    "imdb": "tt29437878",
+    "local_poster": "naal-2.jpg"
+  },
+  {
+    "id": "mulshi-pattern",
+    "title": "Mulshi Pattern",
+    "year": 2018,
+    "language": "Marathi",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "keywords": [
+      "crime",
+      "village",
+      "land",
+      "society"
+    ],
+    "description": "Changing rural land ownership draws young people into conflict and crime.",
+    "runtime": 147,
+    "director": "Pravin Tarde",
+    "cast": [
+      "Om Bhutkar",
+      "Pravin Tarde",
+      "Mohan Joshi",
+      "Upendra Limaye"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Mulshi_pattern.jpg/250px-Mulshi_pattern.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Mulshi_Pattern",
+    "imdb": "tt9310280",
+    "local_poster": "mulshi-pattern.jpg"
+  },
+  {
+    "id": "farzand",
+    "title": "Farzand",
+    "year": 2018,
+    "language": "Marathi",
+    "genres": [
+      "Action",
+      "History",
+      "Adventure"
+    ],
+    "keywords": [
+      "history",
+      "forts",
+      "courage",
+      "mission"
+    ],
+    "description": "A determined warrior leads a difficult historical mission to secure a fort.",
+    "runtime": 155,
+    "director": "Digpal Lanjekar",
+    "cast": [
+      "Prasad Oak",
+      "Ankit Mohan",
+      "Chinmay Mandlekar",
+      "Mrinal Kulkarni",
+      "Mrunmayee Deshpande"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Farzand_Film_Poster.jpg/250px-Farzand_Film_Poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Farzand",
+    "imdb": "tt8396238",
+    "local_poster": "farzand.jpg"
+  },
+  {
+    "id": "fatteshikast",
+    "title": "Fatteshikast",
+    "year": 2019,
+    "language": "Marathi",
+    "genres": [
+      "Action",
+      "History",
+      "Drama"
+    ],
+    "keywords": [
+      "history",
+      "courage",
+      "mission",
+      "war"
+    ],
+    "description": "A historical adventure follows a daring Maratha campaign.",
+    "runtime": 153,
+    "director": "Digpal Lanjekar",
+    "cast": [
+      "Chinmay Mandlekar",
+      "Mrinal Kulkarni",
+      "Harish Dudhade",
+      "Ankit Mohan",
+      "Sameer Dharmadhikari"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/81/Fatteshikast.jpg/250px-Fatteshikast.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Fatteshikast",
+    "imdb": "tt10767976",
+    "local_poster": "fatteshikast.jpg"
+  },
+  {
+    "id": "pawankhind",
+    "title": "Pawankhind",
+    "year": 2022,
+    "language": "Marathi",
+    "genres": [
+      "Action",
+      "History",
+      "Drama"
+    ],
+    "keywords": [
+      "history",
+      "courage",
+      "sacrifice",
+      "war"
+    ],
+    "description": "Maratha warriors face adversity and demonstrate extraordinary resolve during a historic conflict.",
+    "runtime": 153,
+    "director": "Digpal Lanjekar",
+    "cast": [
+      "Chinmay Mandlekar",
+      "Mrinal Kulkarni",
+      "Ajay Purkar",
+      "Ankit Mohan",
+      "Sameer Dharmadhikari"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Pawankhind_film.jpg/250px-Pawankhind_film.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Pawankhind",
+    "imdb": "tt11423818",
+    "local_poster": "pawankhind.jpg"
+  },
+  {
+    "id": "sher-shivraj",
+    "title": "Sher Shivraj",
+    "year": 2022,
+    "language": "Marathi",
+    "genres": [
+      "Action",
+      "History",
+      "Drama"
+    ],
+    "keywords": [
+      "history",
+      "courage",
+      "strategy",
+      "war"
+    ],
+    "description": "A historical drama follows Chhatrapati Shivaji Maharaj through a defining confrontation.",
+    "runtime": 153,
+    "director": "Digpal Lanjekar",
+    "cast": [
+      "Chinmay Mandlekar",
+      "Mrinal Kulkarni",
+      "Mukesh Rishi",
+      "Varsha Usgaonkar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d1/Sher_Shivraj.jpg/250px-Sher_Shivraj.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Sher_Shivraj_(film)",
+    "imdb": "tt17274522",
+    "local_poster": "sher-shivraj.jpg"
+  },
+  {
+    "id": "chandramukhi",
+    "title": "Chandramukhi",
+    "year": 2022,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Music"
+    ],
+    "keywords": [
+      "dance",
+      "music",
+      "love",
+      "politics"
+    ],
+    "description": "A talented performer and a political figure share a complicated relationship.",
+    "runtime": 164,
+    "director": "Prasad Oak",
+    "cast": [
+      "Amruta Khanvilkar",
+      "Adinath Kothare",
+      "Mrunmayee Deshpande"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/Chandramukhi_Marathi_film.jpeg/250px-Chandramukhi_Marathi_film.jpeg",
+    "source_url": "https://en.wikipedia.org/wiki/Chandramukhi_(2022_film)",
+    "imdb": "tt13206784",
+    "local_poster": "chandramukhi.jpg"
+  },
+  {
+    "id": "jhimma",
+    "title": "Jhimma",
+    "year": 2021,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "travel",
+      "independence",
+      "life"
+    ],
+    "description": "A group of women take a trip abroad and discover new perspectives on their lives.",
+    "runtime": 130,
+    "director": "Hemant Dhome",
+    "cast": [
+      "Suhas Joshi",
+      "Nirmiti Sawant",
+      "Sonalee Kulkarni",
+      "Siddharth Chandekar",
+      "Kshitee Jog"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2e/Jhimma_film.jpg/250px-Jhimma_film.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jhimma",
+    "imdb": "tt10622972",
+    "local_poster": "jhimma.jpg",
+    "runtime_source": "https://www.cbfcindia.gov.in/assets/pdf/Films_certified_2021.pdf#page=172"
+  },
+  {
+    "id": "jhimma-2",
+    "title": "Jhimma 2",
+    "year": 2023,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "friendship",
+      "travel",
+      "independence",
+      "relationships"
+    ],
+    "description": "Old friends and new companions reunite for a journey filled with surprises.",
+    "runtime": 137,
+    "director": "Hemant Dhome",
+    "cast": [
+      "Rinku Rajguru",
+      "Shivani Surve",
+      "Suhas Joshi",
+      "Nirmiti Sawant",
+      "Suchitra Bandekar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cc/Jhimma_2_film_poster.jpg/250px-Jhimma_2_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jhimma_2",
+    "imdb": "tt27798104",
+    "local_poster": "jhimma-2.jpg"
+  },
+  {
+    "id": "baipan-bhari-deva",
+    "title": "Baipan Bhari Deva",
+    "year": 2023,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "keywords": [
+      "sisters",
+      "family",
+      "dance",
+      "relationships"
+    ],
+    "description": "Six sisters rediscover their bond while preparing for a traditional competition.",
+    "runtime": 137,
+    "director": "Kedar Shinde",
+    "cast": [
+      "Rohini Hattangadi",
+      "Vandana Gupte",
+      "Sukanya Kulkarni",
+      "Suchitra Bandekar",
+      "Deepa Parab"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/Baipan_Bhaari_Deva.jpg/250px-Baipan_Bhaari_Deva.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Baipan_Bhaari_Deva",
+    "imdb": "tt15554914",
+    "local_poster": "baipan-bhari-deva.jpg"
+  },
+  {
+    "id": "ved",
+    "title": "Ved",
+    "year": 2022,
+    "language": "Marathi",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "keywords": [
+      "love",
+      "marriage",
+      "loss",
+      "relationships"
+    ],
+    "description": "A man struggling with the past confronts the devotion of those close to him.",
+    "runtime": 148,
+    "director": "Riteish Deshmukh",
+    "cast": [
+      "Riteish Deshmukh",
+      "Genelia D'Souza",
+      "Ashok Saraf",
+      "Jiya Shankar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Ved_film_poster.jpg/250px-Ved_film_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Ved_(film)",
+    "imdb": "tt20854842",
+    "local_poster": "ved.jpg"
+  },
+  {
+    "id": "boyz",
+    "title": "Boyz",
+    "year": 2017,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "college",
+      "friendship",
+      "teenage",
+      "growing up"
+    ],
+    "description": "Young friends navigate hostel life, mischief and lessons in companionship.",
+    "runtime": 135,
+    "director": "Vishal Devrukhkar",
+    "cast": [
+      "Sumant Shinde",
+      "Parth Bhalerao",
+      "Pratik Lad",
+      "Ritika Shrotri",
+      "Santosh Juvekar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/07/Boyz_%28film%29_poster.jpg/250px-Boyz_%28film%29_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Boyz_(film)",
+    "imdb": "tt7367852",
+    "local_poster": "boyz.jpg"
+  },
+  {
+    "id": "ghar-banduk-biryani",
+    "title": "Ghar Banduk Biryani",
+    "year": 2023,
+    "language": "Marathi",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "village",
+      "crime",
+      "food",
+      "identity"
+    ],
+    "description": "An unlikely meeting sets three very different people on unexpected paths.",
+    "runtime": 161,
+    "director": "Hemant Jangal Awtade",
+    "cast": [
+      "Akash Thosar",
+      "Nagraj Manjule",
+      "Sayaji Shinde",
+      "Sayli Patil"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/79/Ghar_Banduk_Biryani.jpg/250px-Ghar_Banduk_Biryani.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Ghar_Banduk_Biryani",
+    "imdb": "tt15717192",
+    "local_poster": "ghar-banduk-biryani.jpg"
+  },
+  {
+    "id": "deool",
+    "title": "Deool",
+    "year": 2011,
+    "language": "Marathi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "keywords": [
+      "village",
+      "faith",
+      "society",
+      "community"
+    ],
+    "description": "A village’s response to a spiritual claim brings questions of belief and development.",
+    "runtime": 135,
+    "director": "Umesh Vinayak Kulkarni",
+    "cast": [
+      "Nana Patekar",
+      "Dilip Prabhawalkar",
+      "Girish Kulkarni",
+      "Sonali Kulkarni",
+      "Sharvani Pillai"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cd/Deool.jpg/250px-Deool.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Deool",
+    "imdb": "tt2085783",
+    "local_poster": "deool.jpg",
+    "runtime_source": "https://www.imdb.com/title/tt2085783/"
+  },
+  {
+    "id": "kaksparsh",
+    "title": "Kaksparsh",
+    "year": 2012,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "family",
+      "tradition",
+      "history",
+      "love"
+    ],
+    "description": "A family confronts tradition and duty as relationships change over time.",
+    "runtime": 147,
+    "director": "Mahesh Manjrekar",
+    "cast": [
+      "Sachin Khedekar",
+      "Priya Bapat",
+      "Medha Manjrekar",
+      "Savita Malpekar",
+      "Ketaki Mategaonkar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/08/Kaksparsh.jpg/250px-Kaksparsh.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Kaksparsh",
+    "imdb": "tt2400377",
+    "local_poster": "kaksparsh.jpg"
+  },
+  {
+    "id": "jogwa",
+    "title": "Jogwa",
+    "year": 2009,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "keywords": [
+      "tradition",
+      "love",
+      "society",
+      "identity"
+    ],
+    "description": "Two people bound by a religious tradition seek freedom and companionship.",
+    "runtime": 114,
+    "director": "Rajiv Patil",
+    "cast": [
+      "Upendra Limaye",
+      "Mukta Barve"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Jogwa_%28movie_poster%29.jpg/250px-Jogwa_%28movie_poster%29.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jogwa",
+    "imdb": "tt1653015",
+    "local_poster": "jogwa.jpg"
+  },
+  {
+    "id": "balgandharva",
+    "title": "Balgandharva",
+    "year": 2011,
+    "language": "Marathi",
+    "genres": [
+      "Drama",
+      "Music",
+      "History"
+    ],
+    "keywords": [
+      "theatre",
+      "classical music",
+      "art",
+      "biography"
+    ],
+    "description": "A legendary performer pursues excellence in music and theatre while facing personal challenges.",
+    "runtime": 124,
+    "director": "Ravi Jadhav",
+    "cast": [
+      "Subodh Bhave",
+      "Vibhavari Deshpande",
+      "Prachiti Mhatre",
+      "Kishor Kadam",
+      "Avinash Narkar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/16/Balgandharva_film.png/250px-Balgandharva_film.png",
+    "source_url": "https://en.wikipedia.org/wiki/Balgandharva_(film)",
+    "imdb": "tt1929373",
+    "local_poster": "balgandharva.png"
+  },
+  {
+    "id": "zapatlela",
+    "title": "Zapatlela",
+    "year": 1993,
+    "language": "Marathi",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "keywords": [
+      "supernatural",
+      "doll",
+      "folklore",
+      "crime"
+    ],
+    "description": "A comic tale turns spooky when a sinister spirit possesses a puppet.",
+    "runtime": 149,
+    "director": "Mahesh Kothare",
+    "cast": [
+      "Mahesh Kothare",
+      "Laxmikant Berde",
+      "Kishori Ambiye",
+      "Pooja Pawar",
+      "Madhu Kambikar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Zapatlela_1.jpg/250px-Zapatlela_1.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Zapatlela",
+    "imdb": "tt0233979",
+    "local_poster": "zapatlela.jpg"
+  },
+  {
+    "id": "pachadlela",
+    "title": "Pachadlela",
+    "year": 2004,
+    "language": "Marathi",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "keywords": [
+      "haunted",
+      "supernatural",
+      "friendship",
+      "mystery"
+    ],
+    "description": "Friends encounter mischievous supernatural forces in an old mansion.",
+    "runtime": 135,
+    "director": "Mahesh Kothare",
+    "cast": [
+      "Bharat Jadhav",
+      "Shreyas Talpade",
+      "Laxmikant Berde",
+      "Vandana Gupte",
+      "Dilip Prabhawalkar"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b1/Pachadlela_film.jpg/250px-Pachadlela_film.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Pachadlela",
+    "imdb": "tt1122600",
+    "local_poster": "pachadlela.jpg"
+  },
+  {
+    "id": "the-matrix",
+    "title": "The Matrix",
+    "year": 1999,
+    "language": "English",
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "keywords": [
+      "reality",
+      "mind",
+      "future",
+      "hero"
+    ],
+    "description": "A computer hacker discovers that the world he knows conceals a deeper reality.",
+    "runtime": 136,
+    "director": "The Wachowskis",
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss",
+      "Hugo Weaving",
+      "Joe Pantoliano"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/The_Matrix.png/250px-The_Matrix.png",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "imdb": "tt0133093",
+    "local_poster": "the-matrix.png"
+  },
+  {
+    "id": "the-lion-king",
+    "title": "The Lion King",
+    "year": 1994,
+    "language": "English",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "keywords": [
+      "family",
+      "identity",
+      "destiny",
+      "friendship"
+    ],
+    "description": "A young lion must find his way home and embrace responsibility.",
+    "runtime": 88,
+    "director": "Roger Allers, Rob Minkoff",
+    "cast": [
+      "Matthew Broderick",
+      "James Earl Jones",
+      "Jeremy Irons",
+      "Jonathan Taylor Thomas",
+      "Moira Kelly"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "imdb": "tt0110357",
+    "local_poster": "the-lion-king.jpg"
+  },
+  {
+    "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "language": "English",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "keywords": [
+      "friendship",
+      "journey",
+      "courage",
+      "destiny"
+    ],
+    "description": "An unlikely fellowship embarks on a perilous journey to protect their world.",
+    "runtime": 178,
+    "director": "Peter Jackson",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Liv Tyler",
+      "Viggo Mortensen",
+      "Sean Astin"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
+    "imdb": "tt0120737",
+    "local_poster": "the-lord-of-the-rings-the-fellowship-of-the-ring.jpg"
+  },
+  {
+    "id": "inside-out-2",
+    "title": "Inside Out 2",
+    "year": 2024,
+    "language": "English",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "keywords": [
+      "mind",
+      "growing up",
+      "friendship",
+      "identity"
+    ],
+    "description": "New emotions complicate a teenager’s life as she navigates growing up.",
+    "runtime": 96,
+    "director": "Kelsey Mann",
+    "cast": [
+      "Amy Poehler",
+      "Phyllis Smith",
+      "Lewis Black",
+      "Tony Hale",
+      "Liza Lapira"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f7/Inside_Out_2_poster.jpg/250px-Inside_Out_2_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Inside_Out_2",
+    "imdb": "tt22022452",
+    "local_poster": "inside-out-2.jpg"
+  },
+  {
+    "id": "titanic",
+    "title": "Titanic",
+    "year": 1997,
+    "language": "English",
+    "genres": [
+      "Romance",
+      "Drama",
+      "History"
+    ],
+    "keywords": [
+      "love",
+      "history",
+      "survival",
+      "journey"
+    ],
+    "description": "Two young passengers connect aboard a ship on its fateful maiden voyage.",
+    "runtime": 195,
+    "director": "James Cameron",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Kate Winslet",
+      "Billy Zane",
+      "Kathy Bates",
+      "Frances Fisher"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Titanic_%281997_film%29_poster.png/250px-Titanic_%281997_film%29_poster.png",
+    "source_url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "imdb": "tt0120338",
+    "local_poster": "titanic.png"
+  },
+  {
+    "id": "the-truman-show",
+    "title": "The Truman Show",
+    "year": 1998,
+    "language": "English",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "keywords": [
+      "reality",
+      "identity",
+      "society",
+      "freedom"
+    ],
+    "description": "A man begins to question the seemingly perfect world around him.",
+    "runtime": 103,
+    "director": "Peter Weir",
+    "cast": [
+      "Jim Carrey",
+      "Laura Linney",
+      "Noah Emmerich",
+      "Natascha McElhone",
+      "Holland Taylor"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/The_Truman_Show",
+    "imdb": "tt0120382",
+    "local_poster": "the-truman-show.jpg"
+  },
+  {
+    "id": "the-social-network",
+    "title": "The Social Network",
+    "year": 2010,
+    "language": "English",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "keywords": [
+      "technology",
+      "ambition",
+      "friendship",
+      "career"
+    ],
+    "description": "A young programmer’s creation reshapes his friendships and the world of communication.",
+    "runtime": 120,
+    "director": "David Fincher",
+    "cast": [
+      "Jesse Eisenberg",
+      "Andrew Garfield",
+      "Justin Timberlake",
+      "Armie Hammer",
+      "Max Minghella"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8c/The_Social_Network_film_poster.png/250px-The_Social_Network_film_poster.png",
+    "source_url": "https://en.wikipedia.org/wiki/The_Social_Network",
+    "imdb": "tt1285016",
+    "local_poster": "the-social-network.png"
+  },
+  {
+    "id": "jurassic-park",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "language": "English",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Thriller"
+    ],
+    "keywords": [
+      "science",
+      "creatures",
+      "survival",
+      "adventure"
+    ],
+    "description": "Visitors to a remarkable wildlife park must confront the risks of bringing ancient creatures back.",
+    "runtime": 127,
+    "director": "Steven Spielberg",
+    "cast": [
+      "Sam Neill",
+      "Laura Dern",
+      "Jeff Goldblum",
+      "Richard Attenborough",
+      "Bob Peck"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)",
+    "imdb": "tt0107290",
+    "local_poster": "jurassic-park.jpg"
+  },
+  {
+    "id": "the-sixth-sense",
+    "title": "The Sixth Sense",
+    "year": 1999,
+    "language": "English",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Drama"
+    ],
+    "keywords": [
+      "supernatural",
+      "childhood",
+      "secrets",
+      "psychology"
+    ],
+    "description": "A child psychologist meets a boy whose frightening experiences challenge ordinary explanations.",
+    "runtime": 107,
+    "director": "M. Night Shyamalan",
+    "cast": [
+      "Bruce Willis",
+      "Toni Collette",
+      "Olivia Williams",
+      "Haley Joel Osment"
+    ],
+    "poster": "",
+    "poster_source": "https://upload.wikimedia.org/wikipedia/en/a/a4/The_Sixth_Sense_poster.png",
+    "source_url": "https://en.wikipedia.org/wiki/The_Sixth_Sense",
+    "imdb": "tt0167404",
+    "local_poster": "the-sixth-sense.png"
+  },
+  {
+    "id": "finding-nemo",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "language": "English",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "keywords": [
+      "family",
+      "journey",
+      "friendship",
+      "courage"
+    ],
+    "description": "A protective father crosses the ocean to find his missing son with an unlikely companion.",
+    "runtime": 100,
+    "director": "Andrew Stanton",
+    "cast": [
+      "Albert Brooks",
+      "Ellen DeGeneres",
+      "Alexander Gould",
+      "Willem Dafoe",
+      "Geoffrey Rush"
+    ],
+    "poster": "",
+    "poster_source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/Finding_Nemo.jpg/250px-Finding_Nemo.jpg",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "imdb": "tt0266543",
+    "local_poster": "finding-nemo.jpg"
+  }
+]

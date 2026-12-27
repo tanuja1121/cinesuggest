@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Sign up' if mode == 'signup' else 'Login' }} — CineSuggest{% endblock %}
+{% block content %}
+<section class="auth-shell container">
+  <div class="auth-art"><span class="eyebrow">YOUR PERSONAL CINEMA</span><h1>Great stories.<br><span>One place.</span></h1><p>Discover new favourites and keep the movies you love within reach.</p></div>
+  <div class="auth-card glass">
+    <span class="brand-icon">▶</span>
+    <h1>{{ 'Create an account' if mode == 'signup' else 'Welcome back' }}</h1>
+    <p>{{ 'Start your personal movie watchlist.' if mode == 'signup' else 'Sign in to your movie watchlist.' }}</p>
+    {% if error %}<div class="form-error" role="alert">{{ error }}</div>{% endif %}
+    <form method="post" class="auth-form">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      {% if mode == 'signup' %}<label>Name<input required name="name" maxlength="80" placeholder="Your name" autocomplete="name" value="{{ request.form.get('name','') }}"></label>{% endif %}
+      <label>Email<input type="email" name="email" placeholder="you@example.com" required maxlength="254" autocomplete="email" value="{{ request.form.get('email','') }}"></label>
+      <label>Password<input type="password" name="password" placeholder="Your password" required {% if mode == 'signup' %}minlength="8"{% endif %} maxlength="128" autocomplete="{{ 'new-password' if mode == 'signup' else 'current-password' }}"></label>
+      <button class="button primary" type="submit">{{ 'Sign up' if mode == 'signup' else 'Login' }} →</button>
+    </form>
+    <p>{{ 'Already have an account?' if mode == 'signup' else 'New to CineSuggest?' }} <a class="cyan-text" href="{{ url_for('login' if mode == 'signup' else 'signup') }}">{{ 'Login' if mode == 'signup' else 'Sign up' }}</a></p>
+  </div>
+</section>
+{% endblock %}
